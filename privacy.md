@@ -1,62 +1,29 @@
 # GeoFun Privacy Policy
 
-**Last updated: 29 December 2026**
+**Last updated: 30 December 2026**
 
-GeoFun is a geography quiz application developed by Arda Deniz Tugrul.
+This policy describes GeoFun 1.3, a geography quiz game developed by Arda Deniz Tugrul. Earlier versions may differ; the [previously published policy](https://github.com/Freebirdtravel/freebirdtravel.github.io/blob/e438274/privacy.md) remains available.
 
-## 1. Personal information
+## Playing GeoFun
 
-GeoFun does not require users to create an account or provide personal information to play.
+GeoFun 1.3 is free and ad-free. It has no in-app purchases and does not use advertising or advertising-consent SDKs. You do not need an account or need to provide personal information to play.
 
-## 2. Advertising
+## Data stored on your device
 
-The free version of GeoFun uses Google AdMob to display advertisements. Google and its advertising partners may process information including device identifiers, IP addresses, approximate location, advertising interactions, and diagnostic information to deliver advertisements, measure performance and prevent fraud.
+Game progress, scores, statistics, preferences and settings are stored on your device to support the game. GeoFun does not send this gameplay data to the developer. Removing the app removes its local data from the device; separate device backups may retain copies.
 
-Advertising personalisation is subject to applicable privacy requirements, device settings and user choices.
+## Apple services
 
-For further information, please visit:
+GeoFun can check the App Store for an available update by contacting Apple's iTunes lookup service with the app's bundle identifier and storefront country. As with a network request, Apple can receive the device's IP address. Apple processes its services under its own [privacy policy](https://www.apple.com/legal/privacy/). The app uses the installed app and system versions on the device to evaluate the result.
 
-- [Google Privacy Policy](https://policies.google.com/privacy)
-- [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites)
+## Notifications
 
-## 3. Privacy choices and consent
+If you allow notifications, GeoFun can schedule gameplay reminders on your device. You can change notification permission in iOS Settings.
 
-GeoFun uses Google's User Messaging Platform to manage advertising consent where applicable.
+## Contact and privacy
 
-Users may manage or withdraw their advertising consent through the privacy options available within the application, where required.
+If you contact us, we receive your email address and the information you include so that we can respond. For privacy questions or requests, contact Arda Deniz Tugrul at ardatugrul1999@gmail.com. Depending on your jurisdiction, you may have rights concerning your personal information.
 
-## 4. In-app purchases
+## Changes
 
-GeoFun Pro is an optional one-time purchase that removes advertisements and unlocks additional trivia content.
-
-Purchases are processed by Apple through the App Store. GeoFun does not receive users' payment card details.
-
-## 5. Local data storage
-
-GeoFun may store gameplay progress, preferences, settings and purchase entitlement information on the user's device to support application functionality.
-
-## 6. Notifications
-
-GeoFun may request permission to send gameplay reminders. Notification permissions can be managed through the device's system settings.
-
-## 7. Data retention and privacy rights
-
-Information processed by third-party services is subject to their respective privacy policies and retention practices.
-
-Depending on their jurisdiction, users may have rights concerning access, correction, deletion and restriction of personal data processing.
-
-## 8. Children's privacy
-
-GeoFun does not require users to submit personal information directly. Advertising and third-party data processing must be managed in accordance with applicable children's privacy requirements.
-
-## 9. Changes to this policy
-
-This privacy policy may be updated to reflect changes to GeoFun, its services or applicable privacy requirements.
-
-## 10. Contact
-
-For privacy questions or requests, please contact:
-
-Arda Deniz Tugrul
-
-Email: ardatugrul1999@gmail.com
+This policy may be updated if GeoFun or its data practices change.
