@@ -16,6 +16,8 @@ Game progress, scores, statistics, preferences and settings are stored on your d
 
 GeoFun can check the App Store for an available update by contacting Apple's iTunes lookup service with the app's bundle identifier and storefront country. As with a network request, Apple can receive the device's IP address. Apple processes its services under its own [privacy policy](https://www.apple.com/legal/privacy/). The app uses the installed app and system versions on the device to evaluate the result.
 
+On iOS 18 and later, GeoFun may use Apple's Translation framework for non-English quiz and capital questions. The system may download language data from Apple, which handles its services under its privacy policy.
+
 ## Notifications
 
 If you allow notifications, GeoFun can schedule gameplay reminders on your device. You can change notification permission in iOS Settings.
